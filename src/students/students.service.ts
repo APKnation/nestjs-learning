@@ -13,6 +13,11 @@ export class StudentsService {
       name: 'Patrick',
       course: 'Computer Science',
     },
+    {
+      id: 3,
+      name: 'Kafuka',
+      course: 'Computer Science',
+    },
   ];
 
   getAllStudents() {
