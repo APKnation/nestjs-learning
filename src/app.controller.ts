@@ -8,7 +8,6 @@ export class AppController {
   @Get()
   getStudents() {
     return {
-      message: 'Students retrieved successfully',
       data: this.studentsService.getAllStudents(),
     };
   }
